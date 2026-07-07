@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "title": "Merkezi Konumda Satılık 3+1 Daire",
+    "type": "Satılık",
+    "price": "2850000",
+    "location": "Van / İpekyolu",
+    "sqm": "145",
+    "rooms": "3+1",
+    "bathrooms": "2",
+    "floor": "4",
+    "featured": "1",
+    "status": "active",
+    "image": "assets/img/property-1.svg",
+    "description": "Aile yaşamına uygun, ferah planlı, merkezi konumda modern daire. Kaliteli malzeme, geniş kullanım alanı ve yatırım değeri yüksek konum avantajı sunar."
+  },
+  {
+    "id": "2",
+    "title": "Yeni Projede Geniş 2+1 Daire",
+    "type": "Satılık",
+    "price": "2250000",
+    "location": "Van / Tuşba",
+    "sqm": "115",
+    "rooms": "2+1",
+    "bathrooms": "1",
+    "floor": "2",
+    "featured": "1",
+    "status": "active",
+    "image": "assets/img/property-2.svg",
+    "description": "Yeni yapı kalitesi, kullanışlı oda düzeni ve modern yaşam standartlarını bir arada sunan seçkin daire."
+  },
+  {
+    "id": "3",
+    "title": "Kurumsal Kullanıma Uygun Kiralık Ofis",
+    "type": "Kiralık",
+    "price": "28000",
+    "location": "Van / Merkez",
+    "sqm": "90",
+    "rooms": "Ofis",
+    "bathrooms": "1",
+    "floor": "1",
+    "featured": "0",
+    "status": "active",
+    "image": "assets/img/property-3.svg",
+    "description": "İşlek caddeye yakın, profesyonel kullanım için uygun, prestijli ofis alanı."
+  }
+]

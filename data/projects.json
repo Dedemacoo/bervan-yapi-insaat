@@ -1,0 +1,35 @@
+[
+  {
+    "id": "p1",
+    "title": "BER VAN Prestij Konutları",
+    "category": "Devam Eden Proje",
+    "location": "Van / İpekyolu",
+    "year": "2026",
+    "status": "active",
+    "featured": "1",
+    "image": "assets/img/project-1.svg",
+    "description": "Modern mimari, güvenli yapı sistemi ve yüksek yaşam standardı sunan prestijli konut projesi."
+  },
+  {
+    "id": "p2",
+    "title": "Modern Yaşam Villaları",
+    "category": "Tamamlanan Proje",
+    "location": "Van / Edremit",
+    "year": "2025",
+    "status": "active",
+    "featured": "1",
+    "image": "assets/img/project-2.svg",
+    "description": "Doğa ile uyumlu, geniş bahçeli ve aile yaşamına uygun villa konsepti."
+  },
+  {
+    "id": "p3",
+    "title": "Ticari Alan ve Ofis Projesi",
+    "category": "Planlanan Proje",
+    "location": "Van / Merkez",
+    "year": "2026",
+    "status": "active",
+    "featured": "0",
+    "image": "assets/img/project-3.svg",
+    "description": "Yatırım değeri yüksek lokasyonda, kurumsal kullanım için tasarlanmış ticari alan projesi."
+  }
+]
